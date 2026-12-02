@@ -15,7 +15,7 @@ A lightweight endless runner game developed in vanilla JavaScript, featuring smo
 
 - **Spacebar / ↑ Arrow** → Jump  
 - **Avoid** obstacles to survive longer  
-- **Score** increases with time — test your reflexes!
+- **Score** increases with time — test your reflexes! 
 
 
 ## Project collection
